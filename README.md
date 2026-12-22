@@ -22,13 +22,13 @@ This project builds a Hybrid Cloud setup by connecting a local Private Cloud (Vi
 AWS EC2 | VPC | S3 | EBS | CloudWatch | Apache2 | Ubuntu Linux | VirtualBox | Vagrant
 
 ## Screenshots
-![Architecture](architecturenew.jpeg)
-![EC2 Instance](ec2.png)
-![Security Group](security-group.png)
-![EBS Volume](ebs.png)
-![S3 Bucket](s3.png)
-![CloudWatch Alarm](CloudWatch-Alarm.png)
-![Website](website.png.jpeg)
-![Apache Status](Apache2terminalStatus.jpeg)
+![1. Architecture](architecturenew.jpeg)
+![2. EC2 Instance](ec2.png)
+![3. Security Group](security-group.png)
+![4. EBS Volume](ebs.png)
+![5. S3 Bucket](s3.png)
+![6. CloudWatch Alarm](CloudWatch-Alarm.png)
+![7. Website](website.png.jpeg)
+![8. Apache Status](Apache2terminalStatus.jpeg)
 ## Key Learning
 Sensitive data stays in Private Cloud, scalable apps go to Public Cloud. That is the real power of Hybrid Cloud.
