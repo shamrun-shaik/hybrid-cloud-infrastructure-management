@@ -22,7 +22,7 @@ This project builds a Hybrid Cloud setup by connecting a local Private Cloud (Vi
 AWS EC2 | VPC | S3 | EBS | CloudWatch | Apache2 | Ubuntu Linux | VirtualBox | Vagrant
 
 ## Screenshots
-![Architecture](architecture new.jpeg)
+![Architecture](architecturenew.jpeg)
 ![EC2 Instance](ec2.png)
 ![Security Group](security-group.png)
 ![EBS Volume](ebs.png)
