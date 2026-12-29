@@ -30,6 +30,7 @@ AWS EC2 | VPC | S3 | EBS | CloudWatch | Apache2 | Ubuntu Linux | VirtualBox | Va
 ![06. CloudWatch Alarm](CloudWatch%20alarm.png)
 ![07. Website](website.png.jpeg)
 ![08. Apache Status](Apache2%20terminal%20Status.jpeg)
+
 [09. Click Here to View Project Report PDF](Hybrid%20cloud%20infrastructure%20management%20system.pdf)
 ## Key Learning
 Sensitive data stays in Private Cloud, scalable apps go to Public Cloud. That is the real power of Hybrid Cloud.
