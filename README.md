@@ -29,7 +29,7 @@ AWS EC2 | VPC | S3 | EBS | CloudWatch | Apache2 | Ubuntu Linux | VirtualBox | Va
 ![05. S3 Bucket](05-s3.png)
 ![06. CloudWatch Alarm](06-cloudwatch-alarm.png)
 ![07. Website](07-website.jpeg)
-![08. Apache Status](08-apache-status.jpeg)
+![08. Apache Status](08-apache-terminal-status.jpeg)
 
 [09. Click Here to View Project Report PDF](09-hybrid-cloud-report.pdf)
 ## Key Learning
